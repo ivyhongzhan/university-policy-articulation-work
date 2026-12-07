@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, please cite them using the metadata below."
+title: "Supplementary Replication Package: Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students"
+type: dataset
+authors:
+  - family-names: "Zhan"
+    given-names: "Hong"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0002-1862-0913"
+    email: "hz2030@alumni.york.ac.uk"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ivyhongzhan/university-policy-articulation-work"
+url: "https://ivyhongzhan.github.io/research/masters/"
+keywords:
+  - international students
+  - information practices
+  - articulation work
+  - credibility
+  - personal applicability
+  - help-seeking
+  - Xiaohongshu
+  - WeChat

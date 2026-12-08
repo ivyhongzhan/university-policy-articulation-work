@@ -1,93 +1,50 @@
 # Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students
 
-**Hong Zhan** · Independent Researcher ([ORCID: 0009-0002-1862-0913](https://orcid.org/0009-0002-1862-0913))  
-*Sole-author manuscript under review at Proceedings of the ACM on Human-Computer Interaction (PACM HCI, CSCW)*  
+**Hong Zhan** ([ORCID: 0009-0002-1862-0913](https://orcid.org/0009-0002-1862-0913))  
+*Under review at Proceedings of the ACM on Human-Computer Interaction (PACM HCI, CSCW)*  
 License: [CC BY 4.0](./LICENSE)
 
 - **Manuscript PDF**: [`paper.pdf`](./paper.pdf)
-- **Zenodo Archival Record (DOI)**: https://doi.org/10.5281/zenodo.24977012 (All-version DOI: https://doi.org/10.5281/zenodo.24977011)
-- **Project page**: https://ivyhongzhan.github.io/research/masters/
-- **Companion Python validation toolkit**: https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit
+- **Zenodo Archive**: https://doi.org/10.5281/zenodo.24977012
+- **Project Page**: https://ivyhongzhan.github.io/research/masters/
+- **Codebook Validation Toolkit**: https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit
 
-This repository holds the de-identified supplementary replication materials for *Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students*.
+Deidentified supplementary materials for *Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students*.
 
----
+## Overview
 
-## Study overview
+International students can find accurate policy documents and still remain unsure how a rule applies to them or what step to take next. Drawing on **15 Mandarin interviews** (about 60 minutes each, conducted between February and September 2023) with Chinese students at a UK university (11 master's students in their first year in the UK and 4 undergraduates in years two and three), this study examines **55 firsthand information episodes** and **13 cautionary accounts**.
 
-International students can find credible information and still not know whether they can act on it. Based on **15 semi-structured Mandarin interviews** (~60 minutes each, conducted between February and September 2023) with full-time Chinese students at one UK university (11 one-year master's students resident `<1 year`; 4 undergraduates resident `2–3 years`), this study analyzes **55 first-hand information episodes** alongside **13 secondhand cautionary accounts**.
+Using *situational relevance*, *cognitive authority*, and *articulation work*, the paper separates three judgments (**credibility**, **personal applicability**, and **actionability**) across three stages of work:
 
-Using *situational relevance*, *cognitive authority*, and *articulation work*, the analysis distinguishes three judgments within episodes—**credibility**, **personal applicability**, and **actionability**—and traces:
-1. **Allocating questions across sources**: How students use Chinese-language social platforms (Xiaohongshu, Zhihu, Bilibili, Douyin, Weibo) to discover opportunities and experiential vocabulary while screening promotional cues (*ruanguang* and *yinliu*), consult institutional documents and UK public portals (GOV.UK, NHS, HMRC, DVSA, council webpages) to verify thresholds, and approach staff or peers when individual coverage remains open or contested.
-2. **Repairing terminology, scope, and provenance**: How students repair broad vernacular labels that collapse distinct institutional procedures (e.g., Basic vs. Enhanced DBS; prior informed consent vs. post-experiment debriefing; fiber vs. CO2 laser cutter) and literal English translations that miss institutional terms (*COSHH*, *burden of proof*, *repeat prescriptions*, *Travel Grant*); restore detached temporal, jurisdictional, or cohort conditions; and evaluate multi-platform repetition that lacks independent support.
-3. **Obtaining peer assistance and navigating the social costs of verification**: How peers contribute local process diagnostics, physical evidence location, draft review, language/pathway brokering, and practical resources—and how **competence exposure**, **relational imposition**, and **competitive disclosure** shape whether students ask or hold back.
+1. **Dividing questions across sources**: Students used Chinese social platforms (Xiaohongshu, Zhihu, Bilibili, Douyin, Weibo) to find opportunities and everyday terms while filtering out promotional posts (*ruanguang* and *yinliu*), checked university handbooks and UK public portals (GOV.UK, NHS, HMRC, DVSA, local council pages) for formal rules, and contacted staff or peers when an individual case remained unclear.
+2. **Resolving terminology, missing conditions, and repeated claims**: Participants worked around broad Chinese terms that grouped distinct procedures together (such as Basic vs. Enhanced DBS, prior consent vs. post study debriefing, or different workshop tools) and literal English translations that missed official terms (*COSHH*, *burden of proof*, *repeat prescriptions*, *Travel Grant*), recovered missing dates or cohort rules, and checked whether claims repeated across platforms came from a single source.
+3. **Peer help and the social costs of asking**: Peers helped diagnose local system quirks, locate primary documents, review drafts, and translate terms, while concerns over exposing basic knowledge gaps, imposing on busy peers, or revealing interest in a competitive opportunity shaped when students asked for help.
 
----
+## Contents
 
-## Repository contents
+Raw audio recordings, full Mandarin transcripts, group chat logs, and university identifiers are kept private under ethics approval.
 
-To protect participant confidentiality under institutional ethics approval, raw audio recordings, full Mandarin transcripts, verbatim group-chat logs, and institution-identifying markers are not publicly shared.
-
-| File | Description | Scope / Verified Count |
+| File | Description | Scope |
 | :--- | :--- | :--- |
-| [`S1_Interview_Guide.md`](./S1_Interview_Guide.md) | Bilingual (English & Mandarin) semi-structured interview guide | 5 parts, 9 core question prompts |
-| [`S2_Participant_Characteristics.csv`](./S2_Participant_Characteristics.csv) | Anonymized participant overview (`P01`–`P15`) | 15 participants (11 Master's, 4 Undergraduates) |
-| [`S3_Coding_Framework.md`](./S3_Coding_Framework.md) | Analytic distinctions (`Credibility`, `Personal applicability`, `Actionability`) and 3 primary NVivo code families | Families A (`Source_Allocation`), B (`Repair_Work`), C (`Peer_Articulation`) |
-| [`S4_First_Hand_Episodes_Matrix.csv`](./S4_First_Hand_Episodes_Matrix.csv) | Structured episode matrix of first-hand tasks | 55 first-hand information episodes |
-| [`S5_Cautionary_Accounts_Matrix.csv`](./S5_Cautionary_Accounts_Matrix.csv) | Structured matrix of secondhand stories about roommates/classmates | 13 cautionary accounts across 12 narrators |
-| [`verify_package.py`](./verify_package.py) | Standard-library Python script verifying CSV schemas, counts, cross-table invariants, and SHA-256 checksums | Python 3.9+, zero external dependencies |
-| [`.zenodo.json`](./.zenodo.json) & [`CITATION.cff`](./CITATION.cff) | Archival and citation metadata | CC BY 4.0 |
+| [`S1_Interview_Guide.md`](./S1_Interview_Guide.md) | Bilingual (English and Mandarin) interview guide | 5 parts, 9 question prompts |
+| [`S2_Participant_Characteristics.csv`](./S2_Participant_Characteristics.csv) | Anonymized participant summary (`P01` to `P15`) | 15 participants (11 Master's, 4 Undergraduates) |
+| [`S3_Coding_Framework.md`](./S3_Coding_Framework.md) | Analytic definitions and three NVivo code families | `Source_Allocation`, `Repair_Work`, `Peer_Articulation` |
+| [`S4_First_Hand_Episodes_Matrix.csv`](./S4_First_Hand_Episodes_Matrix.csv) | Episode matrix of firsthand tasks | 55 firsthand episodes |
+| [`S5_Cautionary_Accounts_Matrix.csv`](./S5_Cautionary_Accounts_Matrix.csv) | Matrix of cautionary stories about peers or roommates | 13 accounts across 12 narrators |
+| [`verify_package.py`](./verify_package.py) | Python verification script checking CSV schemas, counts, and SHA256 hashes | Python 3.9+ |
 
----
+## CSV columns
 
-## Exact CSV schema documentation
-
-### 1. `S2_Participant_Characteristics.csv` (15 rows: `P01`–`P15`)
-- `Participant_ID`: Pseudonymous participant identifier (`P01` through `P15`).
-- `Degree_Stage`: Degree level (`One-year Master's (MA/MSc/LLM)` or `Undergraduate (Year 2/3, BA/BSc)`).
-- `Discipline`: Academic field across humanities, social sciences, engineering, health, and life sciences (Art History, Electronic Engineering, Nursing, Business and Management, Social Work, Mathematics, Food Science, Film and Television Production, International Law, Computer Science, Education, Architecture, Biomedical Science, International Relations, Psychology).
-- `Time_in_UK`: Length of residence at interview (`<1 year`, `2 years`, or `3 years`).
-- `First_Hand_Episodes_Count`: Number of first-hand episodes contributed by the participant in `S4` (sums to `55`).
-- `Cautionary_Accounts_Count`: Number of third-party cautionary accounts narrated by the participant in `S5` (sums to `13`).
-- `Primary_Sources_Discussed`: Social platforms, institutional documents, public portals, and interpersonal channels reported across the participant's episodes.
-
-### 2. `S4_First_Hand_Episodes_Matrix.csv` (55 rows)
-- `Episode_ID`: Unique episode identifier (`P01-E01` through `P15-E03`, matching each participant's episode count).
-- `Participant_ID`: Foreign key to `S2_Participant_Characteristics.csv` (`P01`–`P15`).
-- `Task_Domain`: Domain classification (`Institutional/Academic`, `Institutional/Healthcare`, `Institutional/Everyday`, `Everyday/Academic`, `Everyday/Cultural`, `Everyday/Transaction`, `Everyday/Work`).
-- `Concrete_Task`: Identifiable institutional procedure, resource access, or everyday transaction around which the episode is organized.
-- `Initial_Source`: First source or prompt encountered in the episode.
-- `Prompting_Uncertainty_or_Barrier`: Specific uncertainty, conflicting claim, promotional cue (*ruanguang* / *yinliu*), terminology mismatch, missing scope condition, or repeated claim prompting further consultation.
-- `Consultation_Pathway`: Reported sequence of subsequent sources and repair steps.
-- `Interpersonal_Involvement`: Role played by peers, senior students, cohort WeChat groups, or institutional staff (or `None` / withheld request).
-- `Social_Cost_of_Asking`: Relational restraint reported when considering interpersonal checking (`Competence exposure`, `Relational imposition`, `Competitive disclosure`, low-hesitation framing, or `None`).
-- `Interim_Outcome`: Reported task resolution, workaround, premature action, or decision against proceeding.
-
-### 3. `S5_Cautionary_Accounts_Matrix.csv` (13 rows)
-- `Account_ID`: Unique account identifier (`P03-T01` through `P15-T01`; `P05` contributed two accounts, `P05-T01` and `P05-T02`).
-- `Narrator_Participant_ID`: Participant who narrated the secondhand account (`12` distinct participants: `P03`–`P06` and `P08`–`P15`).
-- `Task_Domain`: Domain of the reported third-party task.
-- `Reported_Third_Party_Task`: Task faced by the roommate, classmate, teammate, or labmate.
-- `Initial_Source_Reported`: Initial source involved in the reported incident.
-- `Unresolved_Gap_or_Omitted_Check`: Verification step omitted by the third party.
-- `Reported_Pathway`: Sequence of actions or peer intervention described by the narrator.
-- `Peer_Intervention`: Whether and how a peer intervened before or after the negative event.
-- `Reported_Barrier_to_Asking`: Perceived social or competence barrier to asking peers or staff.
-- `Reported_Consequence`: Reported financial, academic, health, or procedural outcome.
-
----
+- **`S2_Participant_Characteristics.csv`** (15 rows): `Participant_ID`, `Degree_Stage`, `Discipline`, `Time_in_UK`, `First_Hand_Episodes_Count` (sums to 55), `Cautionary_Accounts_Count` (sums to 13), `Primary_Sources_Discussed`.
+- **`S4_First_Hand_Episodes_Matrix.csv`** (55 rows): `Episode_ID`, `Participant_ID`, `Task_Domain`, `Concrete_Task`, `Initial_Source`, `Prompting_Uncertainty_or_Barrier`, `Consultation_Pathway`, `Interpersonal_Involvement`, `Social_Cost_of_Asking`, `Interim_Outcome`.
+- **`S5_Cautionary_Accounts_Matrix.csv`** (13 rows): `Account_ID`, `Narrator_Participant_ID`, `Task_Domain`, `Reported_Third_Party_Task`, `Initial_Source_Reported`, `Unresolved_Gap_or_Omitted_Check`, `Reported_Pathway`, `Peer_Intervention`, `Reported_Barrier_to_Asking`, `Reported_Consequence`.
 
 ## Verification
-
-Run the zero-dependency verification script to confirm all schema headers, participant totals, cross-table counts, and SHA-256 file hashes:
 
 ```bash
 python3 verify_package.py
 ```
-
-For codebook and segment-level coding matrix auditing utilities (with synthetic illustration data matching this study's coding tree), see the companion repository [`msc-qualitative-analysis-toolkit`](https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit).
-
----
 
 ## Citation
 
@@ -96,6 +53,6 @@ For codebook and segment-level coding matrix auditing utilities (with synthetic 
   title  = {Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students},
   author = {Zhan, Hong},
   year   = {2026},
-  note   = {Manuscript under review at Proceedings of the ACM on Human-Computer Interaction (CSCW)}
+  note   = {Under review at Proceedings of the ACM on Human-Computer Interaction (CSCW)}
 }
 ```

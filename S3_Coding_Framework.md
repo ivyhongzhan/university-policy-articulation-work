@@ -23,7 +23,7 @@
 - `B1_Terminology_Broad_Vernacular`: Repairing searches where a broad Chinese vernacular label (e.g., "no-criminal-record certificate", "experiment explanation", "laser cutter") collapses distinct institutional procedures (e.g., Basic vs. Enhanced DBS, prior informed consent vs. post-experiment debriefing, fiber vs. CO2 laser).
 - `B2_Terminology_Literal_Translation`: Repairing searches where a literal Chinese-to-English translation (e.g., "dangerous substance assessment", "proof responsibility", "continue medicine", "travel scholarship") fails to match official institutional vocabulary (*COSHH*, *burden of proof*, *repeat prescription*, *Travel Grant*).
 - `B3_Scope_Restoration`: Recovering missing temporal, jurisdictional, institutional, or document-type conditions detached from a circulated claim.
-- `B4_Provenance_and_Repetition`: Evaluating claims repeated across multiple platforms or group chats—either initially treating multi-platform repetition as independent corroboration or recognizing identical copy from a single source.
+- `B4_Provenance_and_Repetition`: Evaluating claims repeated across multiple platforms or group chats, whether initially treating repetition across platforms as independent confirmation or recognizing identical wording from a single source.
 
 ### Family C: Peer Assistance and Social Costs of Verification (`Peer_Articulation`)
 - `C1_Peer_Contributions`:

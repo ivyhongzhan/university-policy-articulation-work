@@ -4,9 +4,10 @@
 *Sole-author manuscript under review at Proceedings of the ACM on Human-Computer Interaction (PACM HCI, CSCW)*  
 License: [CC BY 4.0](./LICENSE)
 
+- **Manuscript PDF**: [`paper.pdf`](./paper.pdf)
+- **Zenodo Archival Record (DOI)**: https://doi.org/10.5281/zenodo.24977012 (All-version DOI: https://doi.org/10.5281/zenodo.24977011)
 - **Project page**: https://ivyhongzhan.github.io/research/masters/
 - **Companion Python validation toolkit**: https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit
-- **Manuscript preprint**: Currently undergoing revision prior to public PDF posting.
 
 This repository holds the de-identified supplementary replication materials for *Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students*.
 

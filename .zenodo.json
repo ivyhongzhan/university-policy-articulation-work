@@ -1,6 +1,6 @@
 {
   "title": "Supplementary Replication Package: Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students",
-  "description": "De-identified qualitative replication artifacts for 'Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students' (sole-author manuscript by Hong Zhan, under review at PACM HCI / CSCW). Includes the bilingual semi-structured interview guide (Mandarin and English), anonymized participant overview (P01–P15; 11 one-year master's and 4 undergraduate students across humanities, social sciences, engineering, health, and life sciences at one UK university), the thematic coding framework distinguishing credibility, personal applicability, and actionability across source allocation, cross-source repair, and peer assistance, the structured 55 first-hand information episodes matrix, the 13 secondhand cautionary accounts matrix, and a standard-library Python verification script.",
+  "description": "De-identified qualitative replication artifacts for 'Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students' (sole-author manuscript by Hong Zhan, under review at PACM HCI / CSCW). Includes the bilingual semi-structured interview guide (Mandarin and English), anonymized participant overview (P01-P15; 11 one-year master's and 4 undergraduate students across humanities, social sciences, engineering, health, and life sciences at one UK university), the thematic coding framework distinguishing credibility, personal applicability, and actionability across source allocation, cross-source repair, and peer assistance, the structured 55 first-hand information episodes matrix, the 13 secondhand cautionary accounts matrix, and a standard-library Python verification script.",
   "creators": [
     {
       "name": "Zhan, Hong",
@@ -9,7 +9,7 @@
     }
   ],
   "access_right": "open",
-  "license": "CC-BY-4.0",
+  "license": "cc-by-4.0",
   "keywords": [
     "international students",
     "information practices",
@@ -22,23 +22,5 @@
     "CSCW",
     "PACM HCI"
   ],
-  "upload_type": "dataset",
-  "publication_date": "2026-12-07",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/ivyhongzhan/university-policy-articulation-work",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit",
-      "relation": "isComplementedBy",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://ivyhongzhan.github.io/research/masters/",
-      "relation": "isDescribedBy",
-      "scheme": "url"
-    }
-  ]
+  "upload_type": "dataset"
 }

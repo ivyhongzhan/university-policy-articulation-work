@@ -1,6 +1,6 @@
 {
-  "title": "Supplementary Replication Package: Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students",
-  "description": "De-identified qualitative replication artifacts for 'Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students' (sole-author manuscript by Hong Zhan, under review at PACM HCI / CSCW). Includes the bilingual semi-structured interview guide (Mandarin and English), anonymized participant overview (P01-P15; 11 one-year master's and 4 undergraduate students across humanities, social sciences, engineering, health, and life sciences at one UK university), the thematic coding framework distinguishing credibility, personal applicability, and actionability across source allocation, cross-source repair, and peer assistance, the structured 55 first-hand information episodes matrix, the 13 secondhand cautionary accounts matrix, and a standard-library Python verification script.",
+  "title": "Supplementary Replication Package: Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students",
+  "description": "De-identified qualitative replication artifacts for 'Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students' (sole-author manuscript by Hong Zhan, under review at PACM HCI / CSCW). Includes the bilingual semi-structured interview guide (Mandarin and English), anonymized participant overview (P01-P15; 11 one-year master's and 4 undergraduate students across humanities, social sciences, engineering, health, and life sciences at one UK university), the thematic coding framework distinguishing credibility, case-specific applicability, and actionability across source allocation, cross-source repair, and peer assistance, the structured 55 first-hand information episodes matrix (36 institutional/academic and 19 everyday service episodes; 29 with active interpersonal participation), the 13 secondhand cautionary accounts matrix, and a standard-library Python verification script.",
   "creators": [
     {
       "name": "Zhan, Hong",
@@ -15,7 +15,7 @@
     "information practices",
     "articulation work",
     "credibility",
-    "personal applicability",
+    "case-specific applicability",
     "help-seeking",
     "Xiaohongshu",
     "WeChat",

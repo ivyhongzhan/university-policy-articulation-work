@@ -1,12 +1,12 @@
 # Supplementary Document S3: Thematic Coding Framework and Operational Definitions
 
-## 1. Analytic Judgments Distinguished Within Episodes
+## 1. Analytic Distinctions Within Episodes
 
-| Analytic Term | Operational Definition in Coding | Boundary / What It Excludes |
-| :--- | :--- | :--- |
-| **Credibility** | Participant's assessment of whether a statement, post, or source is factually accurate or trustworthy in general. | Distinct from whether an accurate claim covers the participant's specific case. |
-| **Personal applicability** | Participant's judgment of whether the stated or unstated conditions of a credible claim or rule (e.g., program, year, visa status, institution, procedure category) cover their own circumstances. | Scoped to institutional and procedural coverage; excludes broader personal preferences or whether an eligible opportunity is worth one's time. |
-| **Actionability** | Whether the participant has sufficient procedural detail, local diagnostic knowledge, feedback, or practical resources to proceed with the task. | Separates information verification from downstream practical support (e.g., equipment rental or transport). |
+| Analytic Term | Analytical Level | Operational Definition in Coding | Boundary / What It Excludes |
+| :--- | :--- | :--- | :--- |
+| **Credibility** | Evaluative judgment (information) | Participant's assessment of whether a statement, post, or source is factually accurate or trustworthy in general. | Distinct from whether an accurate claim covers the participant's specific case. |
+| **Case-specific applicability** | Evaluative judgment (information-situation match) | Focused analytical distinction within situational relevance: participant's judgment of whether the scope conditions attached to a credible claim or rule (e.g., program, year, visa status, institution, jurisdiction, procedure category) cover their own circumstances. | Scoped to institutional and procedural coverage; excludes broader personal preferences or whether an eligible opportunity is worth one's time. |
+| **Actionability** | Task-level condition | Whether the participant has sufficient procedural guidance, local diagnostic knowledge, feedback, or practical resources to proceed with the task. | Operates at the task level rather than as an equivalent information judgment; separates information verification from downstream practical support (e.g., equipment rental or transport). |
 
 ---
 

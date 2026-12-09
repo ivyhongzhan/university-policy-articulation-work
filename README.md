@@ -1,4 +1,4 @@
-# Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students
+# Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students
 
 **Hong Zhan** ([ORCID: 0009-0002-1862-0913](https://orcid.org/0009-0002-1862-0913))  
 *Under review at Proceedings of the ACM on Human-Computer Interaction (PACM HCI, CSCW)*  
@@ -9,13 +9,13 @@ License: [CC BY 4.0](./LICENSE)
 - **Project Page**: https://ivyhongzhan.github.io/research/masters/
 - **Codebook Validation Toolkit**: https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit
 
-Deidentified supplementary materials for *Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students*.
+Deidentified supplementary materials for *Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students*.
 
 ## Overview
 
-International students can find accurate policy documents and still remain unsure how a rule applies to them or what step to take next. Drawing on **15 Mandarin interviews** (about 60 minutes each, conducted between February and September 2023) with Chinese students at a UK university (11 master's students in their first year in the UK and 4 undergraduates in years two and three), this study examines **55 firsthand information episodes** and **13 cautionary accounts**.
+International students can find accurate documents and still remain unsure how a rule applies to their case or what step to take next. Drawing on **15 Mandarin interviews** (about 60 minutes each, conducted between February and September 2023) with Chinese students at a UK university (11 master's students in their first year in the UK and 4 undergraduates in years two and three), this study examines **55 firsthand information episodes** (36 university and academic episodes and 19 everyday service episodes; 29 involving active interpersonal participation) and **13 cautionary accounts**.
 
-Using *situational relevance*, *cognitive authority*, and *articulation work*, the paper separates three judgments (**credibility**, **personal applicability**, and **actionability**) across three stages of work:
+Using *situational relevance*, *cognitive authority*, and *articulation work*, the paper separates two evaluative judgments about information (**credibility** and **case-specific applicability**) from the task-level condition of **actionability**, and distinguishes individual from cooperative articulation work across three areas:
 
 1. **Dividing questions across sources**: Students used Chinese social platforms (Xiaohongshu, Zhihu, Bilibili, Douyin, Weibo) to find opportunities and everyday terms while filtering out promotional posts (*ruanguang* and *yinliu*), checked university handbooks and UK public portals (GOV.UK, NHS, HMRC, DVSA, local council pages) for formal rules, and contacted staff or peers when an individual case remained unclear.
 2. **Resolving terminology, missing conditions, and repeated claims**: Participants worked around broad Chinese terms that grouped distinct procedures together (such as Basic vs. Enhanced DBS, prior consent vs. post study debriefing, or different workshop tools) and literal English translations that missed official terms (*COSHH*, *burden of proof*, *repeat prescriptions*, *Travel Grant*), recovered missing dates or cohort rules, and checked whether claims repeated across platforms came from a single source.
@@ -50,7 +50,7 @@ python3 verify_package.py
 
 ```bibtex
 @unpublished{zhan2026articulation,
-  title  = {Making University Policies Actionable Through Collaborative Articulation Work Among Chinese International Students},
+  title  = {Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students},
   author = {Zhan, Hong},
   year   = {2026},
   note   = {Under review at Proceedings of the ACM on Human-Computer Interaction (CSCW)}

@@ -5,7 +5,6 @@ type: dataset
 authors:
   - family-names: "Zhan"
     given-names: "Hong"
-    affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0002-1862-0913"
     email: "hz2030@alumni.york.ac.uk"
 license: "CC-BY-4.0"

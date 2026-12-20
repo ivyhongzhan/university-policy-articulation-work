@@ -1,4 +1,4 @@
-# Making Information Actionable: Articulation Work Among Chinese Students at a UK University
+# Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students
 
 **Hong Zhan** ([ORCID: 0009-0002-1862-0913](https://orcid.org/0009-0002-1862-0913))  
 *Under review at Proceedings of the ACM on Human-Computer Interaction (PACM HCI, CSCW)*  
@@ -9,7 +9,7 @@ License: [CC BY 4.0](./LICENSE)
 - **Project Page**: https://ivyhongzhan.github.io/research/masters/
 - **Codebook Validation Toolkit**: https://github.com/ivyhongzhan/msc-qualitative-analysis-toolkit
 
-Deidentified supplementary materials for *Making Information Actionable: Articulation Work Among Chinese Students at a UK University*.
+Deidentified supplementary materials for *Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students*.
 
 ## Overview
 
@@ -50,7 +50,7 @@ python3 verify_package.py
 
 ```bibtex
 @unpublished{zhan2026articulation,
-  title  = {Making Information Actionable: Articulation Work Among Chinese Students at a UK University},
+  title  = {Making Information Actionable Across Platforms, Institutions, and Peer Networks: Articulation Work Among Chinese International Students},
   author = {Zhan, Hong},
   year   = {2026},
   note   = {Under review at Proceedings of the ACM on Human-Computer Interaction (CSCW)}
